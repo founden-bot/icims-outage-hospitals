@@ -2,11 +2,11 @@
 title: Hospital job site down? How to apply during the iCIMS outage
 ---
 
-# Hospital job site down? 50 employers that still take applications during the iCIMS outage
+# Hospital job site down? 53 employers that still take applications during the iCIMS outage
 
-223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. iCIMS said on December 24 that access returns on December 29 at the earliest.
+223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 4 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare and MemorialCare) you can read the jobs, but not apply. iCIMS said on December 24 that access returns on December 29 at the earliest.
 
-The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 50 say how to apply now.
+The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 53 say how to apply now.
 
 The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage) is checked every hour and can email you when your hospital's site is back.
 
@@ -17,6 +17,7 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 ## California
 
 - **Community Health System (Fresno)**: Fill in the interest form on its careers page and a recruiter will reach out. Its website: jobs.communityhealthsystem.org
+- **MemorialCare**: Join the talent community on its careers page and it will write to you about openings. Its website: careers.memorialcare.org
 - **Plumas District Hospital**: Email your resume to the address on its careers page. Its website: pdh.org
 
 ## Florida
@@ -75,9 +76,11 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 - **BJC HealthCare** (Illinois, Missouri): Fill in the temporary form on its careers page. Its website: bjc.org
 - **BrightSpring Health Services** (48 states): Leave your contact details through the Next Steps link on its careers site. Its website: careers.brightspringhealth.com
 - **CCSWW** (Oregon, Washington): Fill in the application on its careers page and send it with your resume to its regional recruiter. Its website: ccsww.org
+- **CommonSpirit Health** (21 states): Read its open jobs on its careers page and save the ones you want until it takes applications again. Its website: commonspirit.careers
 - **Curana Health** (29 states): Send questions to Talentacquisition@curanahealth.com. Its website: curanahealth.com
 - **Devereux Advanced Behavioral Health** (8 states): Email your resume and name the position you want. Its website: devereux.org
 - **Elwyn** (7 states): Search for Elwyn on ZipRecruiter and apply there. Its website: elwyn.org
+- **Enhabit Home Health & Hospice** (33 states): Send your contact information and resume through the form on its careers page, or email contactus@ehab.com. Its website: careers.enhabit.com
 - **EyeSouth Partners** (13 states): Email your resume to Recruiting@eyesouthpartners.com. Its website: eyesouthpartners.com
 - **Fairview Health Services** (Minnesota, Wisconsin): Apply through the temporary portal linked from its careers page. Its website: fairview.org
 - **Fast Pace Health** (10 states): Email your resume to recruiting@fastpacehealth.com, with the position, the location, your phone number and your email address. Its website: fastpacehealth.com

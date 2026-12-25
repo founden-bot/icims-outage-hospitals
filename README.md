@@ -1,14 +1,14 @@
 # iCIMS outage: which hospital job sites are down, and how to apply now
 
-**223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. iCIMS said on December 24 that access returns on December 29 at the earliest.**
+**223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 4 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare and MemorialCare) you can read the jobs, but not apply. iCIMS said on December 24 that access returns on December 29 at the earliest.**
 
-Checked December 24, 10:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
+Checked December 24, 11:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
-The same as an article, by state: [50 employers that say how to apply now](how-to-apply.md).
+The same as an article, by state: [53 employers that say how to apply now](how-to-apply.md).
 
-## Hospitals that say how to apply now (50)
+## Hospitals that say how to apply now (53)
 
 Each employer's own words, read on its own website.
 
@@ -64,6 +64,20 @@ Each employer's own words, read on its own website.
 | [VNS Health](https://nursingjobs.now/employers/vns-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY | Our careers website and online job application system are temporarily unavailable. We apologize for the inconvenience and appreciate your patience as we work to restore access. | Fill in the Candidate Interest Form on its careers page, then apply in full once the site is back. | vnshealth.org |
 | [Wellpath](https://nursingjobs.now/employers/wellpath?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 14 states | We are currently experiencing a temporary system outage with our online application system. | Email your resume to recruiting@wellpath.us. | wellpathcareers.com |
 | [Willow Valley Communities](https://nursingjobs.now/employers/willow-valley-communities?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | PA | Our Applicant Tracking System is temporarily unavailable. In the meantime, we encourage all interested candidates to apply using our Easy Apply option. | Use the Easy Apply option on its careers page. | willowvalleycommunities.org |
+| [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 21 states | Our Applicant Tracking System is temporarily down. Please save jobs or sign up for job alerts and we hope to be back up soon for you to apply! | Read its open jobs on its careers page and save the ones you want until it takes applications again. | commonspirit.careers |
+| [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 33 states | Our application system is temporarily unavailable. | Send your contact information and resume through the form on its careers page, or email contactus@ehab.com. | careers.enhabit.com |
+| [MemorialCare](https://nursingjobs.now/employers/memorialcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA | We're temporarily experiencing issues with our application system, but we'd still love to hear from you! | Join the talent community on its careers page and it will write to you about openings. | careers.memorialcare.org |
+
+## Jobs can be read, but not applied to (4)
+
+These careers pages open and list jobs, but the application itself runs on iCIMS.
+
+| Employer | States |
+|---|---|
+| [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 21 states |
+| [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 33 states |
+| [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 38 states |
+| [MemorialCare](https://nursingjobs.now/employers/memorialcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA |
 
 ## All healthcare job sites still down (223)
 
@@ -292,6 +306,8 @@ Each employer's own words, read on its own website.
 | [Wellpath](https://nursingjobs.now/employers/wellpath?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 14 states |  |
 | [Wesley Enhanced Living](https://nursingjobs.now/employers/wesley-enhanced-living?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | PA |  |
 | [Willow Valley Communities](https://nursingjobs.now/employers/willow-valley-communities?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | PA |  |
+
+Nursing student or new graduate? Our two other daily lists hold the open jobs: [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships) and [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs).
 
 ## If you already applied
 
