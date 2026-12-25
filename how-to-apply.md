@@ -1,0 +1,112 @@
+---
+title: Hospital job site down? How to apply during the iCIMS outage
+---
+
+# Hospital job site down? 50 employers that still take applications during the iCIMS outage
+
+223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. iCIMS said on December 24 that access returns on December 29 at the earliest.
+
+The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 50 say how to apply now.
+
+The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage) is checked every hour and can email you when your hospital's site is back.
+
+## Alabama
+
+- **Infirmary Health**: Look at the list of openings on its careers page, then email your resume with the job title to recruiting@infirmaryhealth.org. Its website: infirmaryhealth.org
+
+## California
+
+- **Community Health System (Fresno)**: Fill in the interest form on its careers page and a recruiter will reach out. Its website: jobs.communityhealthsystem.org
+- **Plumas District Hospital**: Email your resume to the address on its careers page. Its website: pdh.org
+
+## Florida
+
+- **Sarasota Memorial Health Care System**: Email your resume with your phone number, career area and preferred location. Its website: smh.com
+- **Tallahassee Memorial HealthCare**: Send a short application through LinkedIn. Its website: careers.tmh.org
+
+## Indiana
+
+- **Damar Services**: Email your resume and the position you want. Its website: damar.org
+- **Henry County Memorial Hospital**: Email your resume to humanresources@hcmhcares.org or call its Human Resources department at (765) 521-0890. Its website: hchcares.org
+
+## Maryland
+
+- **Lorien Health Services**: Email its recruitment team at the address on its careers page. Its website: lorienhealth.com
+
+## Michigan
+
+- **MyMichigan Health**: Email HRRecruitmentTeam@mymichigan.org. Its website: mymichigan.org
+
+## Missouri
+
+- **St. Luke's Hospital (St. Louis)**: Email your resume to SLHHumanResources@stlukes-stl.com. Its website: stlukes-stl.com
+
+## New Jersey
+
+- **University Radiology**: Email your resume to the recruiters named on its careers page. Its website: univrad.com
+
+## New York
+
+- **Care Design New York**: Email your resume, your name and the location you want to Careers@caredesignny.org. Its website: caredesignny.org
+- **DePaul**: Email your resume to depaulhr@depaul.org. Its website: depaul.org
+- **VNS Health**: Fill in the Candidate Interest Form on its careers page, then apply in full once the site is back. Its website: vnshealth.org
+
+## North Carolina
+
+- **FirstHealth of the Carolinas**: Fill in the form on its careers page and a recruiter will email you. Its website: firsthealth.org
+
+## Pennsylvania
+
+- **Tower Health**: Email your resume to the recruiting contact named in its outage notice. Its website: towerhealth.org
+- **Willow Valley Communities**: Use the Easy Apply option on its careers page. Its website: willowvalleycommunities.org
+
+## Rhode Island
+
+- **Care New England**: Email your resume to its recruiting team. Its website: carenewengland.org
+
+## Several states
+
+- **AccentCare** (28 states): Email your resume to recruiting@accentcare.com. Its website: accentcare.com
+- **Acts Retirement-Life Communities** (9 states): Email your resume and the position you want to ActsRecruiting@actslife.org. Its website: acts-jobs.org
+- **Air Methods** (35 states): Email talentacquisition@airmethods.com for help with an application. Its website: airmethods.com
+- **All Ways Caring HomeCare** (22 states): Leave your contact details through the Next Steps link on its careers site. Its website: careers.allwayscaring.com
+- **Anne Arundel Dermatology** (7 states): Email its recruiting team; it promises a reply within 2 business days. Its website: aadermatology.com
+- **ATI Physical Therapy** (30 states): Email HRrecruiting2@atipt.com for help with an application. Its website: careers.atipt.com
+- **BJC HealthCare** (Illinois, Missouri): Fill in the temporary form on its careers page. Its website: bjc.org
+- **BrightSpring Health Services** (48 states): Leave your contact details through the Next Steps link on its careers site. Its website: careers.brightspringhealth.com
+- **CCSWW** (Oregon, Washington): Fill in the application on its careers page and send it with your resume to its regional recruiter. Its website: ccsww.org
+- **Curana Health** (29 states): Send questions to Talentacquisition@curanahealth.com. Its website: curanahealth.com
+- **Devereux Advanced Behavioral Health** (8 states): Email your resume and name the position you want. Its website: devereux.org
+- **Elwyn** (7 states): Search for Elwyn on ZipRecruiter and apply there. Its website: elwyn.org
+- **EyeSouth Partners** (13 states): Email your resume to Recruiting@eyesouthpartners.com. Its website: eyesouthpartners.com
+- **Fairview Health Services** (Minnesota, Wisconsin): Apply through the temporary portal linked from its careers page. Its website: fairview.org
+- **Fast Pace Health** (10 states): Email your resume to recruiting@fastpacehealth.com, with the position, the location, your phone number and your email address. Its website: fastpacehealth.com
+- **Franciscan Ministries** (Illinois, Indiana, Ohio): Email your resume, or apply through the Indeed list its careers page links to. Its website: franciscanministries.org
+- **Genesis HealthCare** (40 states): Use the temporary job search linked from its careers site. Its website: genesiscareers.jobs
+- **Good Shepherd Hospice** (Kansas, Missouri, Oklahoma, Texas): Submit your resume through the form on its careers page. Its website: goodshepherdhospice.com
+- **Huntsville Hospital Health System** (Alabama, Tennessee): Search its open jobs and apply with the temporary form on its careers page. Its website: huntsvillehospital.org
+- **Marquis Companies** (7 states): Email your resume to its careers address. Its website: marquiscompanies.com
+- **Neuropsychiatric Hospitals** (Arizona, Indiana, Michigan, Ohio, Texas): Email your resume with the job title and location in the subject line. Its website: neuropsychiatrichospitals.net
+- **Newport Healthcare** (8 states): Email your resume to its careers address. Its website: careers.newporthealthcare.com
+- **Orlando Health** (Alabama, Florida): Email your resume with the career area you want. Its website: orlandohealth.com
+- **OSF HealthCare** (Illinois, Michigan): Fill in the career interest form on its careers page. Its website: osfhealthcare.org
+- **Piedmont Healthcare** (Alabama, Georgia, South Carolina): Email your resume to jobs@piedmont.org. Its website: piedmontcareers.org
+- **Presbyterian Homes & Services** (Iowa, Minnesota, Wisconsin): Contact the hiring team at the location where you applied. Its website: preshomes.org
+- **Trilogy Health Services** (Indiana, Kentucky, Michigan, Ohio, Wisconsin): Fill in the short interest form on its careers page. Its website: trilogyhs.com
+- **US Anesthesia Partners** (9 states): Contact a recruiter through its careers page. Its website: usap.com
+- **Vibra Healthcare** (33 states): Email your resume to the address on its careers page, with the job title and location you want. Its website: vibrahealthcare.com
+- **Vinfen** (Connecticut, Massachusetts): Email its recruitment team at the address on its careers page. Its website: vinfen.org
+- **Wellpath** (14 states): Email your resume to recruiting@wellpath.us. Its website: wellpathcareers.com
+- **Yale New Haven Health** (Connecticut, New York, Rhode Island): Fill in the Career Interest Form on its careers page. Its website: ynhhs.org
+
+## If your hospital is not here
+
+- Call the hospital and ask for nurse recruitment. Use the number on its own website, not one from a message you were sent.
+- Have your resume ready as one file, with your license number and state, and the job title you want.
+
+## If you already applied
+
+- iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.
+- If an interview or a start date is close, call human resources now.
+
+Read on each employer's own website and checked December 24, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).

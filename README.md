@@ -2,7 +2,7 @@
 
 **223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. iCIMS said on December 24 that access returns on December 29 at the earliest.**
 
-Checked December 24, 9:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
+Checked December 24, 10:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
