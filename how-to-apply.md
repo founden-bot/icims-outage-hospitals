@@ -2,13 +2,13 @@
 title: Hospital job site down? How to apply during the iCIMS outage
 ---
 
-# Hospital job site down? 53 employers that still take applications during the iCIMS outage
+# Hospital job site down? 60 employers that still take applications during the iCIMS outage
 
-223 of 223 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 4 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare and MemorialCare) you can read the jobs, but not apply. iCIMS said on December 24 that access returns on December 29 at the earliest.
+224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 4 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare and MemorialCare) you can read the jobs, but not apply. iCIMS said on December 24 that access returns on December 29 at the earliest.
 
-The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 53 say how to apply now.
+The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 60 say how to apply now.
 
-The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage) is checked every hour and can email you when your hospital's site is back.
+The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage) is checked every hour and can email you when your hospital's site is back.
 
 ## Alabama
 
@@ -24,6 +24,11 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 
 - **Sarasota Memorial Health Care System**: Email your resume with your phone number, career area and preferred location. Its website: smh.com
 - **Tallahassee Memorial HealthCare**: Send a short application through LinkedIn. Its website: careers.tmh.org
+
+## Illinois
+
+- **Carle Health**: Fill in the temporary form on its careers page. Its website: carlehealth.org
+- **Riverside Healthcare (Kankakee)**: Call its recruitment office at (815) 935-7547. Its website: riversidehealthcare.org
 
 ## Indiana
 
@@ -50,6 +55,7 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 
 - **Care Design New York**: Email your resume, your name and the location you want to Careers@caredesignny.org. Its website: caredesignny.org
 - **DePaul**: Email your resume to depaulhr@depaul.org. Its website: depaul.org
+- **Garnet Health**: Email the recruitment team at RecruitmentTeam@garnethealth.org. Its website: garnethealth.org
 - **VNS Health**: Fill in the Candidate Interest Form on its careers page, then apply in full once the site is back. Its website: vnshealth.org
 
 ## North Carolina
@@ -71,6 +77,7 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 - **Acts Retirement-Life Communities** (9 states): Email your resume and the position you want to ActsRecruiting@actslife.org. Its website: acts-jobs.org
 - **Air Methods** (35 states): Email talentacquisition@airmethods.com for help with an application. Its website: airmethods.com
 - **All Ways Caring HomeCare** (22 states): Leave your contact details through the Next Steps link on its careers site. Its website: careers.allwayscaring.com
+- **American Vision Partners** (Arizona, California, New Mexico, Texas): Email your resume to recruiting@americanvisionpartners.com with the specialty and location you want. Its website: americanvisionpartners.com
 - **Anne Arundel Dermatology** (7 states): Email its recruiting team; it promises a reply within 2 business days. Its website: aadermatology.com
 - **ATI Physical Therapy** (30 states): Email HRrecruiting2@atipt.com for help with an application. Its website: careers.atipt.com
 - **BJC HealthCare** (Illinois, Missouri): Fill in the temporary form on its careers page. Its website: bjc.org
@@ -87,15 +94,18 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 - **Franciscan Ministries** (Illinois, Indiana, Ohio): Email your resume, or apply through the Indeed list its careers page links to. Its website: franciscanministries.org
 - **Genesis HealthCare** (40 states): Use the temporary job search linked from its careers site. Its website: genesiscareers.jobs
 - **Good Shepherd Hospice** (Kansas, Missouri, Oklahoma, Texas): Submit your resume through the form on its careers page. Its website: goodshepherdhospice.com
+- **HealthDrive** (16 states): Email your resume and contact details to the recruiting address on its careers page. Its website: healthdrive.com
 - **Huntsville Hospital Health System** (Alabama, Tennessee): Search its open jobs and apply with the temporary form on its careers page. Its website: huntsvillehospital.org
 - **Marquis Companies** (7 states): Email your resume to its careers address. Its website: marquiscompanies.com
 - **Neuropsychiatric Hospitals** (Arizona, Indiana, Michigan, Ohio, Texas): Email your resume with the job title and location in the subject line. Its website: neuropsychiatrichospitals.net
 - **Newport Healthcare** (8 states): Email your resume to its careers address. Its website: careers.newporthealthcare.com
+- **Norton Healthcare** (Indiana, Kentucky): Email recruitment@nortonhealthcare.org to reach a recruiter. Its website: nortonhealthcare.com
 - **Orlando Health** (Alabama, Florida): Email your resume with the career area you want. Its website: orlandohealth.com
 - **OSF HealthCare** (Illinois, Michigan): Fill in the career interest form on its careers page. Its website: osfhealthcare.org
 - **Piedmont Healthcare** (Alabama, Georgia, South Carolina): Email your resume to jobs@piedmont.org. Its website: piedmontcareers.org
 - **Presbyterian Homes & Services** (Iowa, Minnesota, Wisconsin): Contact the hiring team at the location where you applied. Its website: preshomes.org
 - **Trilogy Health Services** (Indiana, Kentucky, Michigan, Ohio, Wisconsin): Fill in the short interest form on its careers page. Its website: trilogyhs.com
+- **Tutera Senior Living & Health Care** (11 states): Email your resume, with the city and state you want, to talent@tutera.com. Its website: tutera.com
 - **US Anesthesia Partners** (9 states): Contact a recruiter through its careers page. Its website: usap.com
 - **Vibra Healthcare** (33 states): Email your resume to the address on its careers page, with the job title and location you want. Its website: vibrahealthcare.com
 - **Vinfen** (Connecticut, Massachusetts): Email its recruitment team at the address on its careers page. Its website: vinfen.org
@@ -112,4 +122,4 @@ The [live list of all 223 job sites](https://nursingjobs.now/icims-outage-hospit
 - iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.
 - If an interview or a start date is close, call human resources now.
 
-Read on each employer's own website and checked December 24, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
+Read on each employer's own website and checked December 25, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
