@@ -72,7 +72,8 @@ say("# iCIMS outage: which hospital job sites are down, and how to apply now", "
     f"Checked {checked}. Live list, with a search by hospital or state and one email when your hospital's job site is back: "
     f"**[nursingjobs.now/icims-outage-hospital-job-sites]({PAGE}{TAG})**", "",
     "iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it "
-    "looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.", "")
+    "looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.", "",
+    f"The same as an article, by state: [{len(notices)} employers that say how to apply now](how-to-apply.md).", "")
 if back:
     say(f"## Back ({len(back)})", "", "| Employer | States | Status |", "|---|---|---|",
         *[f'| {link(r)} | {where(r)} | {cell(r["status"])} |' for r in back], "")

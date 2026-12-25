@@ -6,6 +6,8 @@ Checked December 24, 10:18 PM ET. Live list, with a search by hospital or state 
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
+The same as an article, by state: [50 employers that say how to apply now](how-to-apply.md).
+
 ## Hospitals that say how to apply now (50)
 
 Each employer's own words, read on its own website.
