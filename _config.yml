@@ -1,2 +1,11 @@
 title: iCIMS outage and hospital job sites
+description: Which hospital job sites are down in the iCIMS outage of December 2026, and how to apply meanwhile.
 theme: jekyll-theme-minimal
+url: https://founden-bot.github.io
+baseurl: /icims-outage-hospitals
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

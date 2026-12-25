@@ -17,3 +17,7 @@ jobs:
           git add README.md how-to-apply.md data/employers.csv
           git diff --cached --quiet || git commit -m "Job sites as of $(date -u +'%b %d, %H:%M UTC')"
           git push
+      - name: Tell search engines which pages changed (IndexNow)
+        run: |
+          python3 -c "import json;b='https://founden-bot.github.io/icims-outage-hospitals/';k='21a2c5b09fba086ce21084f73eb511aa';print(json.dumps({'host':'founden-bot.github.io','key':k,'keyLocation':b+k+'.txt','urlList':[b,b+'how-to-apply.html',b+'story.html']}))" > /tmp/indexnow.json
+          curl -s -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" --data @/tmp/indexnow.json -o /dev/null -w "IndexNow %{http_code}\n" || true
