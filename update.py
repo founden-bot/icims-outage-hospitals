@@ -89,6 +89,9 @@ if cannot_apply:
 if down:
     say(f"## All healthcare job sites still down ({len(down)})", "", "| Employer | States | Open jobs before the outage |", "|---|---|---|",
         *[f"| {link(r)} | {where(r)} | {jobs(r)} |" for r in down], "")
+say("Nursing student or new graduate? Our two other daily lists hold the open jobs: "
+    "[nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships) and "
+    "[new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs).", "")
 say("## If you already applied", "",
     "- iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.",
     "- If an interview or a start date is close, call the hospital's human resources office, on the number on its own website.",
