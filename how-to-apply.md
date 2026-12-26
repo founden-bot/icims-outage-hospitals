@@ -122,4 +122,4 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 - iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.
 - If an interview or a start date is close, call human resources now.
 
-Read on each employer's own website and checked December 25, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
+Read on each employer's own website and checked December 26, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
