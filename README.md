@@ -1,8 +1,8 @@
 # iCIMS outage: which hospital job sites are down, and how to apply now
 
-**224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 4 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare and MemorialCare) you can read the jobs, but not apply. iCIMS said on December 27 that access returns on December 29 at the earliest.**
+**224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. iCIMS said on December 27 that access returns on December 29 at the earliest.**
 
-Checked December 27, 8:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
+Checked December 28, 7:18 AM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
@@ -75,7 +75,7 @@ Each employer's own words, read on its own website.
 | [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 33 states | Our application system is temporarily unavailable. | Send your contact information and resume through the form on its careers page, or email contactus@ehab.com. | careers.enhabit.com |
 | [MemorialCare](https://nursingjobs.now/employers/memorialcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA | We're temporarily experiencing issues with our application system, but we'd still love to hear from you! | Join the talent community on its careers page and it will write to you about openings. | careers.memorialcare.org |
 
-## Jobs can be read, but not applied to (4)
+## Jobs can be read, but not applied to (5)
 
 These careers pages open and list jobs, but the application itself runs on iCIMS.
 
@@ -85,6 +85,7 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 33 states |
 | [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 38 states |
 | [MemorialCare](https://nursingjobs.now/employers/memorialcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA |
+| [Hackensack Meridian Health](https://nursingjobs.now/employers/hackensack-meridian-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NJ |
 
 ## All healthcare job sites still down (224)
 
