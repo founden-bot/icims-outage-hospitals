@@ -89,7 +89,12 @@ if cannot_apply:
 if down:
     say(f"## All healthcare job sites still down ({len(down)})", "", "| Employer | States | Open jobs before the outage |", "|---|---|---|",
         *[f"| {link(r)} | {where(r)} | {jobs(r)} |" for r in down], "")
-say("Nursing student or new graduate? Our two other daily lists hold the open jobs: "
+say("Looking for a job that is open now? Our daily lists show open nursing jobs in every state, with the pay each posting states: "
+    "[registered nurse](https://github.com/founden-bot/Registered-Nurse-Jobs-2027), "
+    "[nurse practitioner](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027), "
+    "[LPN and LVN](https://github.com/founden-bot/LPN-LVN-Jobs-2027), "
+    "[CNA and patient care technician](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027) and "
+    "[travel nurse](https://github.com/founden-bot/Travel-Nurse-Jobs-2027). Students and new graduates have two of their own: "
     "[nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships) and "
     "[new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs).", "")
 say("## If you already applied", "",
