@@ -2,7 +2,7 @@
 
 **224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. As of December 28, iCIMS has no confirmed return date. It plans to restore access in waves over several days.**
 
-Checked December 29, 2:18 AM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
+Checked December 29, 12:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
@@ -27,7 +27,6 @@ Each employer's own words, read on its own website.
 | [Infirmary Health](https://nursingjobs.now/employers/infirmary-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AL | Our applicant tracking system, iCIMS, is currently unavailable. | Look at the list of openings on its careers page, then email your resume with the job title to recruiting@infirmaryhealth.org. | infirmaryhealth.org |
 | [Elwyn](https://nursingjobs.now/employers/elwyn?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA, ME, MA, NJ, NC, PA, RI | In the meantime, you can view current job openings and apply by visiting ZipRecruiter and searching for “Elwyn.” | Search for Elwyn on ZipRecruiter and apply there. | elwyn.org |
 | [Marquis Companies](https://nursingjobs.now/employers/marquis-companies?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA, IL, IA, NE, NV, OR, WA | Our career site is temporarily unavailable, but we'd still love to hear from you! Please send your resume to careers@marquiscompanies.com, and a member of our team will follow up with you. | Email your resume to its careers address. | marquiscompanies.com |
-| [BrightSpring Health Services](https://nursingjobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 48 states | During this outage, you can search for roles, save jobs, and submit your contact information for consideration related to the specific job openings listed on our career site. | Leave your contact details through the Next Steps link on its careers site. | careers.brightspringhealth.com |
 | [Carle Health](https://nursingjobs.now/employers/carle-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | IL | Candidates can still submit applications through a temporary form on the Carle Health careers page. | Fill in the temporary form on its careers page. | carlehealth.org |
 | [Community Health System (Fresno)](https://nursingjobs.now/employers/community-health-system?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA | Our job application system continues to experience a system wide outage and is temporarily unavailable. | Fill in the interest form on its careers page and a recruiter will reach out. | jobs.communityhealthsystem.org |
 | [Garnet Health](https://nursingjobs.now/employers/garnet-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY | Please contact our recruitment team via email at: RecruitmentTeam@garnethealth.org | Email the recruitment team at RecruitmentTeam@garnethealth.org. | garnethealth.org |
@@ -51,6 +50,7 @@ Each employer's own words, read on its own website.
 | [American Vision Partners](https://nursingjobs.now/employers/american-vision-partners?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AZ, CA, NM, TX | Since open positions are temporarily unavailable to view, please include the specialty or type of opportunity you are interested in, along with your preferred location, when submitting your resume. | Email your resume to recruiting@americanvisionpartners.com with the specialty and location you want. | americanvisionpartners.com |
 | [Anne Arundel Dermatology](https://nursingjobs.now/employers/anne-arundel-dermatology?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | FL, GA, MD, NC, PA, TN, VA | In the meantime, you may email recruiting@aadermatology.com with your inquiry, and we will reply within 2 business days. | Email its recruiting team; it promises a reply within 2 business days. | aadermatology.com |
 | [ATI Physical Therapy](https://nursingjobs.now/employers/ati-physical-therapy?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 30 states | Our applicant tracking system is currently experiencing a temporary outage. For assistance with job applications or any application-related inquiries, please email us at HRrecruiting2@atipt.com. | Email HRrecruiting2@atipt.com for help with an application. | careers.atipt.com |
+| [BrightSpring Health Services](https://nursingjobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 48 states | During this outage, you can search for roles, save jobs, and submit your contact information for consideration related to the specific job openings listed on our career site. | Leave your contact details through the Next Steps link on its careers site. | careers.brightspringhealth.com |
 | [Care Design New York](https://nursingjobs.now/employers/care-design-new-york?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY | For the time being, all interested applicants can send their resumes via email to the team directly. | Email your resume, your name and the location you want to Careers@caredesignny.org. | caredesignny.org |
 | [CCSWW](https://nursingjobs.now/employers/ccsww?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | OR, WA | The CCSWW/AHA Job Board is currently down due to an outage at our provider ICIMS. | Fill in the application on its careers page and send it with your resume to its regional recruiter. | ccsww.org |
 | [Curana Health](https://nursingjobs.now/employers/curana-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 29 states | Our job listing and application system is temporarily unavailable due to a nationwide iCIMS outage. | Send questions to Talentacquisition@curanahealth.com. | curanahealth.com |
@@ -126,7 +126,6 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Appalachian Regional Healthcare](https://nursingjobs.now/employers/appalachian-regional-healthcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | KY, WV |  |
 | [Baptist Neighborhood Hospital](https://nursingjobs.now/employers/baptist-neighborhood-hospital?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | TX |  |
 | [Blythedale Children's Hospital](https://nursingjobs.now/employers/blythedale-childrens-hospital?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY |  |
-| [BrightSpring Health Services](https://nursingjobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 48 states |  |
 | [BronxCare Health System](https://nursingjobs.now/employers/bronxcare-health-system?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY |  |
 | [CarePoint Health Management Associates](https://nursingjobs.now/employers/carepoint-health-management-associates?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NJ, NY |  |
 | [Carle Health](https://nursingjobs.now/employers/carle-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | IL |  |
@@ -151,7 +150,6 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Heywood Hospital](https://nursingjobs.now/employers/heywood-hospital?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | MA |  |
 | [Hillsboro Medical Center](https://nursingjobs.now/employers/hillsboro-medical-center?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | OR |  |
 | [Huntsville Hospital Health System](https://nursingjobs.now/employers/hh-health-system?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AL, TN |  |
-| [InnovAge](https://nursingjobs.now/employers/innovage?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA, CO, FL, NM, PA, VA |  |
 | [Kennedy Krieger Institute](https://nursingjobs.now/employers/kennedy-krieger-institute?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | MD |  |
 | [Kettering Health](https://nursingjobs.now/employers/kettering-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | OH |  |
 | [Maimonides Health](https://nursingjobs.now/employers/maimonides-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY |  |
@@ -160,7 +158,6 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Midland Health](https://nursingjobs.now/employers/midland-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | TX |  |
 | [MJHS Health System](https://nursingjobs.now/employers/mjhs-health-system?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY |  |
 | [MyMichigan Health](https://nursingjobs.now/employers/mymichigan-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | MI |  |
-| [NaphCare](https://nursingjobs.now/employers/naphcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 15 states |  |
 | [Norman Regional Health System](https://nursingjobs.now/employers/norman-regional-health-system?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | OK |  |
 | [Northern Arizona Healthcare](https://nursingjobs.now/employers/northern-arizona-healthcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AZ |  |
 | [Northside Hospital](https://nursingjobs.now/employers/northside-hospital?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | GA |  |
@@ -212,6 +209,7 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [BayCare Medical Group](https://nursingjobs.now/employers/baycare-medical-group?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | FL |  |
 | [Benedictine](https://nursingjobs.now/employers/benedictine?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | MO |  |
 | [Better Health Group Services](https://nursingjobs.now/employers/better-health-group-services?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AL, FL, OK |  |
+| [BrightSpring Health Services](https://nursingjobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 48 states |  |
 | [BrightView Health](https://nursingjobs.now/employers/brightview-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | KY, MD, NC, OH, VA |  |
 | [Brightview Senior Living](https://nursingjobs.now/employers/brightview-senior-living?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CT, MD, MA, NJ, NY, PA, RI, VA |  |
 | [Cambrian Homecare](https://nursingjobs.now/employers/cambrian-homecare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA |  |
@@ -257,6 +255,7 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Helio Health](https://nursingjobs.now/employers/helio-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | NY |  |
 | [Hospice of the West](https://nursingjobs.now/employers/hospice-of-the-west?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AZ |  |
 | [Immanuel](https://nursingjobs.now/employers/immanuel?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | IA, NE |  |
+| [InnovAge](https://nursingjobs.now/employers/innovage?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA, CO, FL, NM, PA, VA |  |
 | [KidsCare Home Health](https://nursingjobs.now/employers/kidscare-home-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 9 states |  |
 | [Kisco Senior Living](https://nursingjobs.now/employers/kisco-senior-living?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 10 states |  |
 | [LifeLinc Anesthesia](https://nursingjobs.now/employers/lifelinc-anesthesia?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AL, AR, CA, GA, MS, NV, SC, TN |  |
@@ -269,6 +268,7 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Mindpath Health](https://nursingjobs.now/employers/mindpath-health?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AZ, CA, FL, NC, TX |  |
 | [Monte Nido & Affiliates](https://nursingjobs.now/employers/monte-nido-and-affiliates?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 11 states |  |
 | [MPOWERHealth](https://nursingjobs.now/employers/mpowerhealth?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 12 states |  |
+| [NaphCare](https://nursingjobs.now/employers/naphcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | 15 states |  |
 | [National Health Care Associates](https://nursingjobs.now/employers/national-health-care-associates?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CT, ME, MA, NH, NY, VT |  |
 | [Neuropsychiatric Hospitals](https://nursingjobs.now/employers/neuropsychiatric-hospitals?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | AZ, IN, MI, OH, TX |  |
 | [Newport Healthcare](https://nursingjobs.now/employers/newport-healthcare?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | CA, CT, GA, MN, PA, UT, VA, WA |  |
