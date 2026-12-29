@@ -64,6 +64,9 @@ if len(listed) < 200 or not checked or not lead:
     sys.exit(f"the page gave {len(listed)} employers, checked '{checked}': nothing written")
 notices = [r for r in down + cannot_apply if (r.get("says") or {}).get("how")]
 jobs = lambda r: f'{r["jobs"]:,}' if r.get("jobs") else ""
+# What becomes of an application already sent, said twice below (iCIMS's update of December 29, 4:30 PM ET).
+APPLIED = ("- iCIMS said on December 29 that it expects to restore its data as it was on December 16, so an application sent on December 17, "
+           "before the shutdown, may be missing. Neither you nor the hospital can open any application there until access returns.")
 
 out = io.StringIO()
 say = lambda *lines: out.write("\n".join(lines) + "\n")
@@ -98,7 +101,7 @@ say("Looking for a job that is open now? Our daily lists show open nursing jobs 
     "[nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships) and "
     "[new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs).", "")
 say("## If you already applied", "",
-    "- iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.",
+    APPLIED,
     "- If an interview or a start date is close, call the hospital's human resources office, on the number on its own website.",
     "- Job boards may hide jobs that lead to an iCIMS address, so a job that vanished from them may still be open.", "",
     "## How this is counted", "",
@@ -138,7 +141,7 @@ tell("## If your hospital is not here", "",
      "- Call the hospital and ask for nurse recruitment. Use the number on its own website, not one from a message you were sent.",
      "- Have your resume ready as one file, with your license number and state, and the job title you want.", "",
      "## If you already applied", "",
-     "- iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.",
+     APPLIED,
      "- If an interview or a start date is close, call human resources now.", "",
      f"Read on each employer's own website and checked {day}, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. "
      f"It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back]({PAGE}{TAG}).")
