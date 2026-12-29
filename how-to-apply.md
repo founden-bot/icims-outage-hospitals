@@ -2,16 +2,17 @@
 title: Hospital job site down? How to apply during the iCIMS outage
 ---
 
-# Hospital job site down? 60 employers that still take applications during the iCIMS outage
+# Hospital job site down? 62 employers that still take applications during the iCIMS outage
 
-224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. iCIMS said on December 27 that access returns on December 29 at the earliest.
+224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. As of December 28, iCIMS has no confirmed return date. It plans to restore access in waves over several days.
 
-The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 60 say how to apply now.
+The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 62 say how to apply now.
 
 The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage) is checked every hour and can email you when your hospital's site is back.
 
 ## Alabama
 
+- **AltaPointe Health Systems**: Email your resume to employment@altapointe.org with the job you want, your preferred work location and your phone number. Its website: altapointe.org
 - **Infirmary Health**: Look at the list of openings on its careers page, then email your resume with the job title to recruiting@infirmaryhealth.org. Its website: infirmaryhealth.org
 
 ## California
@@ -28,7 +29,7 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 ## Illinois
 
 - **Carle Health**: Fill in the temporary form on its careers page. Its website: carlehealth.org
-- **Riverside Healthcare (Kankakee)**: Call its recruitment office at (815) 935-7547. Its website: riversidehealthcare.org
+- **Riverside Healthcare (Kankakee)**: Email your resume to hr@rhc.net and watch your inbox for interview and offer updates. Its website: riversidehealthcare.org
 
 ## Indiana
 
@@ -61,6 +62,10 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 ## North Carolina
 
 - **FirstHealth of the Carolinas**: Fill in the form on its careers page and a recruiter will email you. Its website: firsthealth.org
+
+## Ohio
+
+- **Kettering Health**: On Kettering Health’s Careers page, choose “alternative application process” to search for jobs and apply. Its website: ketteringhealth.org
 
 ## Pennsylvania
 
@@ -122,4 +127,4 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 - iCIMS has not said that any application was lost. Neither you nor the hospital can open it there until access returns.
 - If an interview or a start date is close, call human resources now.
 
-Read on each employer's own website and checked December 28, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
+Read on each employer's own website and checked December 29, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
