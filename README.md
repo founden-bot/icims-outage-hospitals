@@ -2,7 +2,7 @@
 
 **224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. As of December 28, iCIMS has no confirmed return date. It plans to restore access in waves over several days.**
 
-Checked December 29, 12:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
+Checked December 29, 3:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
@@ -318,7 +318,7 @@ These careers pages open and list jobs, but the application itself runs on iCIMS
 | [Wesley Enhanced Living](https://nursingjobs.now/employers/wesley-enhanced-living?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | PA |  |
 | [Willow Valley Communities](https://nursingjobs.now/employers/willow-valley-communities?utm_source=github&utm_medium=list&utm_campaign=icims-outage) | PA |  |
 
-Nursing student or new graduate? Our two other daily lists hold the open jobs: [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships) and [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs).
+Looking for a job that is open now? Our daily lists show open nursing jobs in every state, with the pay each posting states: [registered nurse](https://github.com/founden-bot/Registered-Nurse-Jobs-2027), [nurse practitioner](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027), [LPN and LVN](https://github.com/founden-bot/LPN-LVN-Jobs-2027), [CNA and patient care technician](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027) and [travel nurse](https://github.com/founden-bot/Travel-Nurse-Jobs-2027). Students and new graduates have two of their own: [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships) and [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs).
 
 ## If you already applied
 
