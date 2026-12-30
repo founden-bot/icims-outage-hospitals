@@ -2,7 +2,7 @@
 
 **224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. On December 29, iCIMS estimated that the first job sites would come back in the middle of the week of January 4, and all of them 7 to 14 days after that.**
 
-Checked December 30, 2:18 AM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
+Checked December 30, 12:18 PM ET. Live list, with a search by hospital or state and one email when your hospital's job site is back: **[nursingjobs.now/icims-outage-hospital-job-sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage)**
 
 iCIMS is the hiring system behind many hospitals' careers pages. It took its products offline on December 17, 2026 while it looks into a possible security incident. The hospitals are still hiring: only the page where you read jobs and apply is offline.
 
