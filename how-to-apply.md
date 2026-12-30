@@ -2,11 +2,11 @@
 title: Hospital job site down? How to apply during the iCIMS outage
 ---
 
-# Hospital job site down? 62 employers that still take applications during the iCIMS outage
+# Hospital job site down? 65 employers that still take applications during the iCIMS outage
 
 224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. On December 29, iCIMS estimated that the first job sites would come back in the middle of the week of January 4, and all of them 7 to 14 days after that.
 
-The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 62 say how to apply now.
+The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 65 say how to apply now.
 
 The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage) is checked every hour and can email you when your hospital's site is back.
 
@@ -23,7 +23,7 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 
 ## Florida
 
-- **Sarasota Memorial Health Care System**: Email your resume with your phone number, career area and preferred location. Its website: smh.com
+- **Sarasota Memorial Health Care System**: Email HRRecruitingGroup@smh.com with your full name, contact details, resume, preferred work location and the position or career area you want. Its website: smh.com
 - **Tallahassee Memorial HealthCare**: Send a short application through LinkedIn. Its website: careers.tmh.org
 
 ## Illinois
@@ -76,6 +76,10 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 
 - **Care New England**: Email your resume to its recruiting team. Its website: carenewengland.org
 
+## Texas
+
+- **Alpha Omega Hospice**: Email your resume to jobs@carehospice.com. Its website: alphaomegahospice.com
+
 ## Several states
 
 - **AccentCare** (28 states): Email your resume to recruiting@accentcare.com. Its website: accentcare.com
@@ -87,8 +91,10 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 - **ATI Physical Therapy** (30 states): Email HRrecruiting2@atipt.com for help with an application. Its website: careers.atipt.com
 - **BJC HealthCare** (Illinois, Missouri): Fill in the temporary form on its careers page. Its website: bjc.org
 - **BrightSpring Health Services** (48 states): Leave your contact details through the Next Steps link on its careers site. Its website: careers.brightspringhealth.com
+- **Care Hospice** (Georgia, South Carolina): Email your resume to jobs@carehospice.com. Its website: carehospice.com
 - **CCSWW** (Oregon, Washington): Fill in the application on its careers page and send it with your resume to its regional recruiter. Its website: ccsww.org
 - **CommonSpirit Health** (21 states): Read its open jobs on its careers page and save the ones you want until it takes applications again. Its website: commonspirit.careers
+- **Continuum Hospice** (California, Massachusetts): Email your resume to jobs@carehospice.com. Its website: continuumhospice.com
 - **Curana Health** (29 states): Send questions to Talentacquisition@curanahealth.com. Its website: curanahealth.com
 - **Devereux Advanced Behavioral Health** (8 states): Email your resume and name the position you want. Its website: devereux.org
 - **Elwyn** (7 states): Search for Elwyn on ZipRecruiter and apply there. Its website: elwyn.org
@@ -127,4 +133,4 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 - iCIMS said on December 29 that it expects to restore its data as it was on December 16, so an application sent on December 17, before the shutdown, may be missing. Neither you nor the hospital can open any application there until access returns.
 - If an interview or a start date is close, call human resources now.
 
-Read on each employer's own website and checked December 29, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
+Read on each employer's own website and checked December 30, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
