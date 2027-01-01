@@ -4,7 +4,7 @@ title: Hospital job site down? How to apply during the iCIMS outage
 
 # Hospital job site down? 68 employers that still take applications during the iCIMS outage
 
-224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. As of December 30, iCIMS expected the first job sites to come back in the middle of the week of January 4 and all of them 7 to 14 days later.
+224 of 224 healthcare employers' job sites are still down. They run on iCIMS, a hiring system that has been offline since December 17. At 5 more (CommonSpirit Health, Enhabit Home Health & Hospice, Acadia Healthcare, MemorialCare and Hackensack Meridian Health) you can read the jobs, but not apply. As of December 31, iCIMS expected the first job sites to come back in the middle of the week of January 4 and all of them 7 to 14 days later.
 
 The hospitals have not stopped hiring. What is offline is the page where you read their jobs and apply. iCIMS took it down itself while it looks into a possible security incident. Some hospitals have put up a short form or an email address in the meantime. We read each hospital's own website, and these 68 say how to apply now.
 
@@ -19,7 +19,7 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 
 - **Community Health System (Fresno)**: Fill in the interest form on its careers page and a recruiter will reach out. Its website: jobs.communityhealthsystem.org
 - **MemorialCare**: Join the talent community on its careers page and it will write to you about openings. Its website: careers.memorialcare.org
-- **Plumas District Hospital**: Email your resume to the address on its careers page. Its website: pdh.org
+- **Plumas District Hospital**: Email your resume to Nick Clawson at the address on the careers page. You can also contact him about an application you already sent. Its website: pdh.org
 
 ## Florida
 
@@ -29,7 +29,7 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 ## Illinois
 
 - **Carle Health**: Fill in the temporary form on its careers page. Its website: carlehealth.org
-- **Riverside Healthcare (Kankakee)**: Email your resume to hr@rhc.net and watch your inbox for interview and offer updates. Its website: riversidehealthcare.org
+- **Riverside Healthcare (Kankakee)**: Choose Apply or Contact HR in the Careers Site Update notice. Use the short form to apply or check your application, then watch your email. Its website: riversidehealthcare.org
 
 ## Indiana
 
@@ -109,7 +109,7 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 - **Hazelden Betty Ford Foundation** (6 states): Email your resume. Its recruiters write back if there is a match. Its website: hazeldenbettyford.org
 - **HealthDrive** (16 states): Email your resume and contact details to the recruiting address on its careers page. Its website: healthdrive.com
 - **Huntsville Hospital Health System** (Alabama, Tennessee): Search its open jobs and apply with the temporary form on its careers page. Its website: huntsvillehospital.org
-- **Marquis Companies** (7 states): Email your resume to its careers address. Its website: marquiscompanies.com
+- **Marquis Companies** (7 states): Fill out the Careers Interest Form or email your resume to the careers team. Its website: marquiscompanies.com
 - **Neuropsychiatric Hospitals** (Arizona, Indiana, Michigan, Ohio, Texas): Email your resume with the job title and location in the subject line. Its website: neuropsychiatrichospitals.net
 - **Newport Healthcare** (8 states): Email your resume to its careers address. Its website: careers.newporthealthcare.com
 - **Norton Healthcare** (Indiana, Kentucky): Email recruitment@nortonhealthcare.org to reach a recruiter. Its website: nortonhealthcare.com
@@ -136,4 +136,4 @@ The [live list of all 224 job sites](https://nursingjobs.now/icims-outage-hospit
 - iCIMS said on December 29 that it expects to restore its data as it was on December 16, so an application sent on December 17, before the shutdown, may be missing. Neither you nor the hospital can open any application there until access returns.
 - If an interview or a start date is close, call human resources now.
 
-Read on each employer's own website and checked December 31, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
+Read on each employer's own website and checked January 1, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back](https://nursingjobs.now/icims-outage-hospital-job-sites?utm_source=github&utm_medium=list&utm_campaign=icims-outage).
