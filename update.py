@@ -3,7 +3,7 @@
 That page opens every job site once an hour, so this file never judges a site itself: it copies the page's own list, and
 stops (exit 1, nothing written) when it cannot read all of it. Run by the workflow of this repository every three hours.
 """
-import csv, io, json, os, re, sys, urllib.request
+import csv, datetime, io, json, os, re, sys, urllib.request
 
 PAGE = "https://nursingjobs.now/icims-outage-hospital-job-sites"
 TAG = "?utm_source=github&utm_medium=list&utm_campaign=icims-outage"
@@ -143,7 +143,7 @@ tell("## If your hospital is not here", "",
      "## If you already applied", "",
      APPLIED,
      "- If an interview or a start date is close, call human resources now.", "",
-     f"Read on each employer's own website and checked {day}, 2026. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. "
+     f"Read on each employer's own website and checked {day}, {2026 if day.startswith('December') else datetime.datetime.now(datetime.timezone.utc).year}. NursingJobs.Now is an independent nursing job board run by O-mega Enterprise, Inc. "
      f"It is not affiliated with iCIMS or with the hospitals named. [See whether your hospital's job site is back]({PAGE}{TAG}).")
 
 here = os.path.dirname(os.path.abspath(__file__))
